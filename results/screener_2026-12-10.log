@@ -1,0 +1,21 @@
+2026-12-10 18:57:07,453 | INFO | Starting NSE screener run for 2026-12-10 on 20 stocks
+2026-12-10 18:57:21,363 | INFO | Full results saved to /home/runner/work/screener-v2/screener-v2/results/screener_2026-12-10.csv
+2026-12-10 18:57:21,364 | INFO | Dashboard data written to /home/runner/work/screener-v2/screener-v2/results/data.json
+2026-12-10 18:57:21,365 | INFO | Live site data written to /home/runner/work/screener-v2/screener-v2/docs/data.json
+2026-12-10 18:57:21,365 | INFO | No stocks crossed the alert threshold (75.0) today.
+2026-12-10 18:57:21,365 | INFO | 
+======================================================================
+TOP 10 BY SCORE - 2026-12-10
+======================================================================
+2026-12-10 18:57:21,366 | INFO | RELIANCE INDUSTRIES LTD (RELIANCE.NS    ) | Score:    nan | P/E:   21.1 | P/B:  1.83 | ROE: 0.08759 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,366 | INFO | TATA CONSULTANCY SERV LT (TCS.NS         ) | Score:    nan | P/E:   18.5 | P/B:  8.12 | ROE: 0.45573002 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,366 | INFO | HDFC BANK LTD        (HDFCBANK.NS    ) | Score:    nan | P/E:   18.8 | P/B:  2.16 | ROE: 0.11005 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,367 | INFO | INFOSYS LIMITED      (INFY.NS        ) | Score:    nan | P/E:   16.4 | P/B:  5.10 | ROE: 0.29951 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,367 | INFO | ICICI BANK LTD.      (ICICIBANK.NS   ) | Score:    nan | P/E:   20.2 | P/B:  3.05 | ROE: 0.1649 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,367 | INFO | BHARTI AIRTEL LIMITED (BHARTIARTL.NS  ) | Score:    nan | P/E:   39.8 | P/B:  7.89 | ROE: 0.21389 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,367 | INFO | STATE BANK OF INDIA  (SBIN.NS        ) | Score:    nan | P/E:   11.6 | P/B:  1.55 | ROE: 0.14671999 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,367 | INFO | LARSEN & TOUBRO LTD. (LT.NS          ) | Score:    nan | P/E:   31.9 | P/B:  5.01 | ROE: 0.17875 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,367 | INFO | ITC LTD              (ITC.NS         ) | Score:    nan | P/E:   20.2 | P/B:  5.29 | ROE: 0.26790002 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,368 | INFO | HINDUSTAN UNILEVER LTD. (HINDUNILVR.NS  ) | Score:    nan | P/E:   49.3 | P/B: 10.69 | ROE: 0.21564 | 1M mom:    nan% | From 52wH:    nan%
+2026-12-10 18:57:21,368 | INFO | 
+Disclaimer: Educational/research tool only, not investment advice. Verify all data independently before trading.
