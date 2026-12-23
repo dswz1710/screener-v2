@@ -1,0 +1,21 @@
+2026-12-23 10:56:35,097 | INFO | Starting NSE screener run for 2026-12-23 on 20 stocks
+2026-12-23 10:56:45,949 | INFO | Full results saved to /home/runner/work/screener-v2/screener-v2/results/screener_2026-12-23.csv
+2026-12-23 10:56:45,950 | INFO | Dashboard data written to /home/runner/work/screener-v2/screener-v2/results/data.json
+2026-12-23 10:56:45,950 | INFO | Live site data written to /home/runner/work/screener-v2/screener-v2/docs/data.json
+2026-12-23 10:56:45,951 | INFO | No stocks crossed the alert threshold (75.0) today.
+2026-12-23 10:56:45,951 | INFO | 
+======================================================================
+TOP 10 BY SCORE - 2026-12-23
+======================================================================
+2026-12-23 10:56:45,951 | INFO | ITC LTD              (ITC.NS         ) | Score:  70.17 | P/E:   20.1 | P/B:  5.34 | ROE: 0.26790002 | 1M mom:   0.96% | From 52wH: -22.17%
+2026-12-23 10:56:45,951 | INFO | INFOSYS LIMITED      (INFY.NS        ) | Score:  67.16 | P/E:   14.7 | P/B:  4.60 | ROE: 0.29951 | 1M mom:   0.24% | From 52wH: -33.11%
+2026-12-23 10:56:45,951 | INFO | TATA CONSULTANCY SERV LT (TCS.NS         ) | Score:  66.73 | P/E:   17.5 | P/B:  7.60 | ROE: 0.45573002 | 1M mom:   1.63% | From 52wH: -23.54%
+2026-12-23 10:56:45,951 | INFO | NTPC LTD             (NTPC.NS        ) | Score:  63.92 | P/E:   10.7 | P/B:  1.45 | ROE: 0.14458 | 1M mom:   1.25% | From 52wH: -21.35%
+2026-12-23 10:56:45,951 | INFO | WIPRO LTD            (WIPRO.NS       ) | Score:  63.01 | P/E:   14.7 | P/B:  2.33 | ROE: 0.15939 | 1M mom:  -0.12% | From 52wH: -28.78%
+2026-12-23 10:56:45,952 | INFO | STATE BANK OF INDIA  (SBIN.NS        ) | Score:  62.44 | P/E:   11.1 | P/B:  1.50 | ROE: 0.14671999 | 1M mom:  -3.61% | From 52wH:  -9.98%
+2026-12-23 10:56:45,952 | INFO | ICICI BANK LTD.      (ICICIBANK.NS   ) | Score:  62.38 | P/E:   20.3 | P/B:  3.00 | ROE: 0.1649 | 1M mom:   2.94% | From 52wH:  -3.15%
+2026-12-23 10:56:45,952 | INFO | HDFC BANK LTD        (HDFCBANK.NS    ) | Score:  61.18 | P/E:   18.9 | P/B:  2.19 | ROE: 0.11005 | 1M mom:   5.77% | From 52wH: -12.63%
+2026-12-23 10:56:45,952 | INFO | AXIS BANK LIMITED    (AXISBANK.NS    ) | Score:  60.24 | P/E:   14.9 | P/B:  1.89 | ROE: 0.13885 | 1M mom:   0.90% | From 52wH:  -5.40%
+2026-12-23 10:56:45,952 | INFO | SUN PHARMACEUTICAL IND L (SUNPHARMA.NS   ) | Score:  57.53 | P/E:   47.4 | P/B:  5.78 | ROE: 0.13104 | 1M mom:  15.81% | From 52wH:  -1.29%
+2026-12-23 10:56:45,952 | INFO | 
+Disclaimer: Educational/research tool only, not investment advice. Verify all data independently before trading.
