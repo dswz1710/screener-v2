@@ -1,0 +1,21 @@
+2026-12-31 11:36:41,952 | INFO | Starting NSE screener run for 2026-12-31 on 20 stocks
+2026-12-31 11:36:47,589 | INFO | Full results saved to /home/runner/work/screener-v2/screener-v2/results/screener_2026-12-31.csv
+2026-12-31 11:36:47,590 | INFO | Dashboard data written to /home/runner/work/screener-v2/screener-v2/results/data.json
+2026-12-31 11:36:47,591 | INFO | Live site data written to /home/runner/work/screener-v2/screener-v2/docs/data.json
+2026-12-31 11:36:47,591 | INFO | No stocks crossed the alert threshold (75.0) today.
+2026-12-31 11:36:47,591 | INFO | 
+======================================================================
+TOP 10 BY SCORE - 2026-12-31
+======================================================================
+2026-12-31 11:36:47,592 | INFO | ITC LTD              (ITC.NS         ) | Score:  68.99 | P/E:   19.8 | P/B:  5.21 | ROE: 0.26790002 | 1M mom:  -3.88% | From 52wH: -23.03%
+2026-12-31 11:36:47,592 | INFO | TATA CONSULTANCY SERV LT (TCS.NS         ) | Score:  65.37 | P/E:   17.7 | P/B:  7.66 | ROE: 0.45573002 | 1M mom:  -4.05% | From 52wH: -22.96%
+2026-12-31 11:36:47,592 | INFO | INFOSYS LIMITED      (INFY.NS        ) | Score:  63.97 | P/E:   14.5 | P/B:  4.52 | ROE: 0.29951 | 1M mom:  -7.67% | From 52wH: -34.30%
+2026-12-31 11:36:47,592 | INFO | STATE BANK OF INDIA  (SBIN.NS        ) | Score:  63.19 | P/E:   11.1 | P/B:  1.49 | ROE: 0.14671999 | 1M mom:  -4.64% | From 52wH: -10.71%
+2026-12-31 11:36:47,592 | INFO | ICICI BANK LTD.      (ICICIBANK.NS   ) | Score:  61.80 | P/E:   19.9 | P/B:  2.98 | ROE: 0.1649 | 1M mom:  -1.35% | From 52wH:  -3.64%
+2026-12-31 11:36:47,592 | INFO | AXIS BANK LIMITED    (AXISBANK.NS    ) | Score:  61.40 | P/E:   14.6 | P/B:  1.89 | ROE: 0.13885 | 1M mom:  -0.62% | From 52wH:  -5.35%
+2026-12-31 11:36:47,592 | INFO | WIPRO LTD            (WIPRO.NS       ) | Score:  61.29 | P/E:   14.6 | P/B:  2.31 | ROE: 0.15939 | 1M mom:  -5.33% | From 52wH: -29.46%
+2026-12-31 11:36:47,592 | INFO | NTPC LTD             (NTPC.NS        ) | Score:  60.31 | P/E:   10.5 | P/B:  1.44 | ROE: 0.14458 | 1M mom:  -3.47% | From 52wH: -22.18%
+2026-12-31 11:36:47,592 | INFO | KOTAK MAHINDRA BANK LTD (KOTAKBANK.NS   ) | Score:  58.27 | P/E:   24.2 | P/B:  2.66 | ROE: 0.11835 | 1M mom:   0.38% | From 52wH:  -2.86%
+2026-12-31 11:36:47,592 | INFO | HDFC BANK LTD        (HDFCBANK.NS    ) | Score:  58.21 | P/E:   18.5 | P/B:  2.15 | ROE: 0.11005 | 1M mom:  -2.32% | From 52wH: -14.36%
+2026-12-31 11:36:47,593 | INFO | 
+Disclaimer: Educational/research tool only, not investment advice. Verify all data independently before trading.
